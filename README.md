@@ -19,7 +19,8 @@ Show simple conversions such as `Int` → `Double`, `String` → `Int`, and `Str
 
 ## p1.3.kt – Student Input  
 Read student details from the user (name, enrollment no., branch, etc.) using `Scanner` and print them in a formatted way.  
-![Output](https://drive.google.com/uc?export=view&id=1MqV22hhmzGPy1yY1_lEZktFKW2A3vAMh).
+![Output](https://drive.google.com/uc?export=view&id=1MqV22hhmzGPy1yY1_lEZktFKW2A3vAMh)
+
 
 ---
 
